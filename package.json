@@ -1,0 +1,10 @@
+{
+  "name": "aethera-clinic",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tailwindcss -i ./src/css/input.css -o ./src/output.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
